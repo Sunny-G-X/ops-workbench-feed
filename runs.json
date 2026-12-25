@@ -1,21 +1,29 @@
 {
-  "updatedAt": "2026-12-25T15:14:00+08:00",
+  "updatedAt": "2026-12-25T15:24:30+08:00",
   "runs": [
-    {
-      "cid": "38444479043095298",
-      "line": "shop",
-      "title": "亚马逊-店铺周报",
-      "status": "completed",
-      "startedAt": "2026-12-25T14:55:37+08:00",
-      "ask": "用「亚马逊-店铺周报」技能，跑上上周日到上周六的周报：销售与流量、广告投放、近9"
-    },
     {
       "cid": "38461877524503298",
       "line": "promo",
       "title": "酷湃广告推广",
+      "status": "in_progress",
+      "startedAt": "2026-12-25T15:09:15+08:00",
+      "ask": "https://advertising.coupang.com/…"
+    },
+    {
+      "cid": "38461949888325890",
+      "line": "other",
+      "title": "收集豆包二创形象图片",
       "status": "completed",
-      "startedAt": "2026-12-25T14:58:04+08:00",
-      "ask": "https://wing.coupang.com/tenants/business-insight/sales-analysis 抓全部有销售的选项ID"
+      "startedAt": "2026-12-25T14:59:41+08:00",
+      "ask": "抓取抖音卡通真人版豆包二创图"
+    },
+    {
+      "cid": "38444479043095298",
+      "line": "shop",
+      "title": "店铺管理",
+      "status": "completed",
+      "startedAt": "2026-12-25T14:55:10+08:00",
+      "ask": "用「亚马逊-店铺周报」技能，跑上上周日到上周六的周报：销售与流量、广告投放、近…"
     }
   ]
 }

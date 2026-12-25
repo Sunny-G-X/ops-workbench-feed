@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-25T16:56:00+08:00",
+  "updatedAt": "2026-12-25T17:25:00+08:00",
   "runs": [
     {
       "cid": "38443917663705346",
       "line": "order",
       "title": "订单发货",
-      "status": "in_progress",
+      "status": "completed",
       "startedAt": "2026-12-25T16:53:30+08:00",
+      "finishedAt": "2026-12-25T17:25:00+08:00",
       "ask": "那你先发亚马逊的货"
     },
     {

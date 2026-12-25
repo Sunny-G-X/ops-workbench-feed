@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:55:37+08:00",
+  "updatedAt": "2026-12-25T14:58:04+08:00",
   "runs": [
     {
       "cid": "38444479043095298",
@@ -8,6 +8,14 @@
       "status": "in_progress",
       "startedAt": "2026-12-25T14:55:37+08:00",
       "ask": "用「亚马逊-店铺周报」技能，跑上上周日到上周六的周报：销售与流量、广告投放、近9"
+    },
+    {
+      "cid": "38461877524503298",
+      "line": "promo",
+      "title": "酷湃广告推广",
+      "status": "in_progress",
+      "startedAt": "2026-12-25T14:58:04+08:00",
+      "ask": "https://wing.coupang.com/tenants/business-insight/sales-analysis 抓全部有销售的选项ID"
     }
   ]
 }

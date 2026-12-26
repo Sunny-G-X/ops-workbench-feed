@@ -1,4 +1,4 @@
 {
-  "build": "v42",
+  "build": "v43",
   "note": "工作台版本标记：发版时与 web/refresh.js 的 BUILD 同步改；页面右上角刷新钮靠它判定是否有新包"
 }

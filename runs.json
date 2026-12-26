@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:56:30+08:00",
+  "updatedAt": "2026-12-26T16:05:00+08:00",
   "runs": [
     {
       "cid": "38443917663705346",
@@ -14,8 +14,9 @@
       "cid": "38444602641612290",
       "line": "product",
       "title": "📦 产品维护 ✨",
-      "status": "in_progress",
+      "status": "completed",
       "startedAt": "2026-12-26T14:34:01+08:00",
+      "finishedAt": "2026-12-26T16:05:00+08:00",
       "ask": "（上传文件）",
       "project": "ops"
     },

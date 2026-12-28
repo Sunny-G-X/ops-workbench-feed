@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-28T14:25:14+08:00",
+ "updatedAt": "2026-12-28T15:11:00+08:00",
  "runs": [
+  {
+   "cid": "38444446071528194",
+   "line": "promo",
+   "title": "📣 推广营销 🚀",
+   "status": "in_progress",
+   "startedAt": "2026-12-28T14:32:47+08:00",
+   "finishedAt": "",
+   "ask": "使用亚马逊-新品推广",
+   "project": "ops"
+  },
   {
    "cid": "38457145070471426",
    "line": "service",

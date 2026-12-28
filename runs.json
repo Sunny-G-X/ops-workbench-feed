@@ -1,25 +1,205 @@
 {
- "updatedAt": "2026-12-28T22:15:00+08:00",
+ "updatedAt": "2026-12-28T22:21:00+08:00",
  "runs": [
-  {"cid":"38456885705192194","line":"compliance","title":"🛡️ 合规风控 ⚖️","status":"completed","startedAt":"2026-12-28T18:03:10+08:00","finishedAt":"2026-12-28T18:03:11+08:00","ask":"（上传文件）","project":"ops"},
-  {"cid":"38451813078818818","line":"return","title":"仓储-退货管理","status":"completed","startedAt":"2026-12-28T16:34:00+08:00","finishedAt":"2026-12-28T16:43:00+08:00","ask":"844898908954、844898892902这两个也改派回国","project":"warehouse"},
-  {"cid":"38456885705192194","line":"compliance","title":"🛡️ 合规风控 ⚖️","status":"completed","startedAt":"2026-12-28T16:24:41+08:00","finishedAt":"2026-12-28T16:24:43+08:00","ask":"时效还有多久","project":"ops"},
-  {"cid":"38443917663705346","line":"order","title":"仓储-订单发货","status":"completed","startedAt":"2026-12-28T16:11:00+08:00","finishedAt":"2026-12-28T17:52:00+08:00","ask":"发下亚马逊的货","project":"warehouse"},
-  {"cid":"38451813078818818","line":"return","title":"仓储-退货管理","status":"completed","startedAt":"2026-12-28T16:05:00+08:00","finishedAt":"2026-12-28T16:26:00+08:00","ask":"248694099216\/844899115546这两单改派回国","project":"warehouse"},
-  {"cid":"38456885705192194","line":"compliance","title":"🛡️ 合规风控 ⚖️","status":"completed","startedAt":"2026-12-28T15:48:00+08:00","finishedAt":"2026-12-28T15:52:00+08:00","ask":"B0FCM9CR2V看下这个","project":"ops"},
-  {"cid":"38444479043095298","line":"shop","title":"🏪 店铺管理 📊","status":"completed","startedAt":"2026-12-28T15:35:47+08:00","finishedAt":"2026-12-28T15:36:01+08:00","ask":"本会话有哪些功能","project":"ops"},
-  {"cid":"38451813078818818","line":"return","title":"仓储-退货管理","status":"completed","startedAt":"2026-12-28T15:35:00+08:00","finishedAt":"2026-12-28T15:47:00+08:00","ask":"表里有些图片你要补上啊","project":"warehouse"},
-  {"cid":"38456885705192194","line":"compliance","title":"🛡️ 合规风控 ⚖️","status":"completed","startedAt":"2026-12-28T15:33:00+08:00","finishedAt":"2026-12-28T15:40:00+08:00","ask":"看下有没有新的商品审查","project":"ops"},
-  {"cid":"38444446071528194","line":"promo","title":"📣 推广营销 🚀","status":"completed","startedAt":"2026-12-28T15:32:13+08:00","finishedAt":"2026-12-28T15:32:15+08:00","ask":"（上传文件）","project":"ops"},
-  {"cid":"38444446071528194","line":"promo","title":"📣 推广营销 🚀","status":"completed","startedAt":"2026-12-28T14:32:47+08:00","finishedAt":"2026-12-28T14:32:52+08:00","ask":"使用亚马逊-新品推广","project":"ops"},
-  {"cid":"38457145070471426","line":"service","title":"💬 买家咨询 🌟","status":"completed","startedAt":"2026-12-28T14:05:00+08:00","finishedAt":"2026-12-28T15:10:00+08:00","ask":"回复下客服","project":"support"},
-  {"cid":"38461769202458882","line":"other","title":"店铺查询","status":"completed","startedAt":"2026-12-28T13:59:19+08:00","finishedAt":"2026-12-28T13:59:22+08:00","ask":"店铺查询","project":"ops"},
-  {"cid":"38444602641612290","line":"product","title":"📦 产品维护 ✨","status":"completed","startedAt":"2026-12-28T13:41:42+08:00","finishedAt":"2026-12-28T13:41:45+08:00","ask":"那你上架吧","project":"ops"},
-  {"cid":"38444602641612290","line":"product","title":"📦 产品维护 ✨","status":"completed","startedAt":"2026-12-28T12:02:25+08:00","finishedAt":"2026-12-28T12:02:27+08:00","ask":"这几个新品亚马逊酷湃有上架吗？","project":"ops"},
-  {"cid":"38444479043095298","line":"shop","title":"🏪 店铺管理 📊","status":"completed","startedAt":"2026-12-28T11:12:10+08:00","finishedAt":"2026-12-28T11:12:25+08:00","ask":"你把乐窝那个店的店铺数据发我一下，有没有流量访客之类的页面？你发发我。","project":"ops"},
-  {"cid":"38444602641612290","line":"product","title":"📦 产品维护 ✨","status":"completed","startedAt":"2026-12-28T11:08:35+08:00","finishedAt":"2026-12-28T11:08:47+08:00","ask":"继续上，继续上， 100 个。","project":"ops"},
-  {"cid":"38444446071528194","line":"promo","title":"📣 推广营销 🚀","status":"completed","startedAt":"2026-12-28T10:12:29+08:00","finishedAt":"2026-12-28T10:12:30+08:00","ask":"使用亚马逊-月度广告","project":"ops"},
-  {"cid":"38444479043095298","line":"shop","title":"🏪 店铺管理 📊","status":"completed","startedAt":"2026-12-28T09:18:34+08:00","finishedAt":"2026-12-28T09:18:40+08:00","ask":"切换","project":"ops"},
-  {"cid":"38444602641612290","line":"product","title":"📦 产品维护 ✨","status":"completed","startedAt":"2026-12-28T08:41:20+08:00","finishedAt":"2026-12-28T08:41:26+08:00","ask":"（上传文件）","project":"ops"}
+  {
+   "cid": "38456885705192194",
+   "line": "compliance",
+   "title": "🛡️ 合规风控 ⚖️",
+   "status": "completed",
+   "startedAt": "2026-12-28T18:03:10+08:00",
+   "finishedAt": "2026-12-28T18:03:11+08:00",
+   "ask": "（上传文件）",
+   "project": "ops"
+  },
+  {
+   "cid": "38451813078818818",
+   "line": "return",
+   "title": "仓储-退货管理",
+   "status": "completed",
+   "startedAt": "2026-12-28T16:34:00+08:00",
+   "finishedAt": "2026-12-28T16:43:00+08:00",
+   "ask": "844898908954、844898892902这两个也改派回国",
+   "project": "warehouse"
+  },
+  {
+   "cid": "38456885705192194",
+   "line": "compliance",
+   "title": "🛡️ 合规风控 ⚖️",
+   "status": "completed",
+   "startedAt": "2026-12-28T16:24:41+08:00",
+   "finishedAt": "2026-12-28T16:24:43+08:00",
+   "ask": "时效还有多久",
+   "project": "ops"
+  },
+  {
+   "cid": "38443917663705346",
+   "line": "order",
+   "title": "仓储-订单发货",
+   "status": "completed",
+   "startedAt": "2026-12-28T16:11:00+08:00",
+   "finishedAt": "2026-12-28T17:52:00+08:00",
+   "ask": "发下亚马逊的货",
+   "project": "warehouse"
+  },
+  {
+   "cid": "38451813078818818",
+   "line": "return",
+   "title": "仓储-退货管理",
+   "status": "completed",
+   "startedAt": "2026-12-28T16:05:00+08:00",
+   "finishedAt": "2026-12-28T16:26:00+08:00",
+   "ask": "248694099216/844899115546这两单改派回国",
+   "project": "warehouse"
+  },
+  {
+   "cid": "38456885705192194",
+   "line": "compliance",
+   "title": "🛡️ 合规风控 ⚖️",
+   "status": "completed",
+   "startedAt": "2026-12-28T15:48:00+08:00",
+   "finishedAt": "2026-12-28T15:52:00+08:00",
+   "ask": "B0FCM9CR2V看下这个",
+   "project": "ops"
+  },
+  {
+   "cid": "38444479043095298",
+   "line": "shop",
+   "title": "🏪 店铺管理 📊",
+   "status": "completed",
+   "startedAt": "2026-12-28T15:35:47+08:00",
+   "finishedAt": "2026-12-28T15:36:01+08:00",
+   "ask": "本会话有哪些功能",
+   "project": "ops"
+  },
+  {
+   "cid": "38451813078818818",
+   "line": "return",
+   "title": "仓储-退货管理",
+   "status": "completed",
+   "startedAt": "2026-12-28T15:35:00+08:00",
+   "finishedAt": "2026-12-28T15:47:00+08:00",
+   "ask": "表里有些图片你要补上啊",
+   "project": "warehouse"
+  },
+  {
+   "cid": "38456885705192194",
+   "line": "compliance",
+   "title": "🛡️ 合规风控 ⚖️",
+   "status": "completed",
+   "startedAt": "2026-12-28T15:33:00+08:00",
+   "finishedAt": "2026-12-28T15:40:00+08:00",
+   "ask": "看下有没有新的商品审查",
+   "project": "ops"
+  },
+  {
+   "cid": "38444446071528194",
+   "line": "promo",
+   "title": "📣 推广营销 🚀",
+   "status": "completed",
+   "startedAt": "2026-12-28T15:32:13+08:00",
+   "finishedAt": "2026-12-28T15:32:15+08:00",
+   "ask": "（上传文件）",
+   "project": "ops"
+  },
+  {
+   "cid": "38444446071528194",
+   "line": "promo",
+   "title": "📣 推广营销 🚀",
+   "status": "completed",
+   "startedAt": "2026-12-28T14:32:47+08:00",
+   "finishedAt": "2026-12-28T14:32:52+08:00",
+   "ask": "使用亚马逊-新品推广",
+   "project": "ops"
+  },
+  {
+   "cid": "38457145070471426",
+   "line": "service",
+   "title": "💬 买家咨询 🌟",
+   "status": "completed",
+   "startedAt": "2026-12-28T14:05:00+08:00",
+   "finishedAt": "2026-12-28T15:10:00+08:00",
+   "ask": "回复下客服",
+   "project": "support"
+  },
+  {
+   "cid": "38461769202458882",
+   "line": "other",
+   "title": "店铺查询",
+   "status": "completed",
+   "startedAt": "2026-12-28T13:59:19+08:00",
+   "finishedAt": "2026-12-28T13:59:22+08:00",
+   "ask": "店铺查询",
+   "project": "ops"
+  },
+  {
+   "cid": "38444602641612290",
+   "line": "product",
+   "title": "📦 产品维护 ✨",
+   "status": "completed",
+   "startedAt": "2026-12-28T13:41:42+08:00",
+   "finishedAt": "2026-12-28T13:41:45+08:00",
+   "ask": "那你上架吧",
+   "project": "ops"
+  },
+  {
+   "cid": "38444602641612290",
+   "line": "product",
+   "title": "📦 产品维护 ✨",
+   "status": "completed",
+   "startedAt": "2026-12-28T12:02:25+08:00",
+   "finishedAt": "2026-12-28T12:02:27+08:00",
+   "ask": "这几个新品亚马逊酷湃有上架吗？",
+   "project": "ops"
+  },
+  {
+   "cid": "38444479043095298",
+   "line": "shop",
+   "title": "🏪 店铺管理 📊",
+   "status": "completed",
+   "startedAt": "2026-12-28T11:12:10+08:00",
+   "finishedAt": "2026-12-28T11:12:25+08:00",
+   "ask": "你把乐窝那个店的店铺数据发我一下，有没有流量访客之类的页面？你发发我。",
+   "project": "ops"
+  },
+  {
+   "cid": "38444602641612290",
+   "line": "product",
+   "title": "📦 产品维护 ✨",
+   "status": "completed",
+   "startedAt": "2026-12-28T11:08:35+08:00",
+   "finishedAt": "2026-12-28T11:08:47+08:00",
+   "ask": "继续上，继续上， 100 个。",
+   "project": "ops"
+  },
+  {
+   "cid": "38444446071528194",
+   "line": "promo",
+   "title": "📣 推广营销 🚀",
+   "status": "completed",
+   "startedAt": "2026-12-28T10:12:29+08:00",
+   "finishedAt": "2026-12-28T10:12:30+08:00",
+   "ask": "使用亚马逊-月度广告",
+   "project": "ops"
+  },
+  {
+   "cid": "38444479043095298",
+   "line": "shop",
+   "title": "🏪 店铺管理 📊",
+   "status": "completed",
+   "startedAt": "2026-12-28T09:18:34+08:00",
+   "finishedAt": "2026-12-28T09:18:40+08:00",
+   "ask": "切换",
+   "project": "ops"
+  },
+  {
+   "cid": "38444602641612290",
+   "line": "product",
+   "title": "📦 产品维护 ✨",
+   "status": "completed",
+   "startedAt": "2026-12-28T08:41:20+08:00",
+   "finishedAt": "2026-12-28T08:41:26+08:00",
+   "ask": "（上传文件）",
+   "project": "ops"
+  }
  ]
 }

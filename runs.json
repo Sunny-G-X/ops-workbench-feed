@@ -1,13 +1,23 @@
 {
-  "updatedAt": "2026-12-28T09:58:10+08:00",
+  "updatedAt": "2026-12-28T10:52:30+08:00",
   "runs": [
     {
       "cid": "38444602641612290",
       "line": "product",
       "title": "📦 产品维护 ✨",
       "status": "in_progress",
-      "startedAt": "2026-12-28T09:48:47+08:00",
-      "ask": "继续上啊",
+      "startedAt": "2026-12-28T10:20:15+08:00",
+      "ask": "C",
+      "project": "ops"
+    },
+    {
+      "cid": "38444446071528194",
+      "line": "promo",
+      "title": "📣 推广营销 🚀",
+      "status": "completed",
+      "startedAt": "2026-12-28T10:12:29+08:00",
+      "finishedAt": "2026-12-28T10:12:30+08:00",
+      "ask": "使用亚马逊-月度广告",
       "project": "ops"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:05:00+08:00",
+  "updatedAt": "2026-12-30T14:11:22+08:00",
   "runs": [
     {
       "cid": "38451813078818818",
@@ -14,9 +14,9 @@
       "cid": "38444479043095298",
       "line": "shop",
       "title": "🏪 店铺管理",
-      "status": "in_progress",
+      "status": "completed",
       "startedAt": "2026-12-30T13:56:43+08:00",
-      "finishedAt": "",
+      "finishedAt": "2026-12-30T14:11:22+08:00",
       "ask": "切换下渠道",
       "project": "ops"
     },
